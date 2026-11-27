@@ -1,7 +1,7 @@
 module.exports = {
   botName: "𝐋𝐎𝐕𝐄𝐋𝐘 𝐁𝐎𝐘 • 𝐗𝐕𝟐",
   ownerName: "Samin Bhai",
-  ownerNumber: "91XXXXXXXXXX", // তোর নিজের WhatsApp নম্বর (কান্ট্রি কোডসহ, + ছাড়া)
+  ownerNumber: "+97577121169", // তোর নিজের WhatsApp নম্বর (কান্ট্রি কোডসহ, + ছাড়া)
   prefix: ".",
   
   // তোর Telegram Bot Token বসানো হয়েছে
